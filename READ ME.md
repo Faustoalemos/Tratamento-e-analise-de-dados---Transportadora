@@ -2,8 +2,8 @@
 <div align="center">
   <a href="#-sobre-o-projeto"><b>[ 📌 Sobre ]</b></a> •
   <a href="#-links-do-projeto--portfólio"><b>[ 🔗 Links & Portfólio ]</b></a> •
+  <a href="#-sumário-do-projeto"><b>[ 📚 Sumário ]</b></a> •
   <a href="#-arquitetura-do-repositório"><b>[ 📁 Estrutura ]</b></a> •
-  <a href="#-sumário-das-etapas"><b>[ 📚 Sumário ]</b></a> •
   <a href="#-síntese-executiva-dos-achados-eda"><b>[ 📊 Resultados ]</b></a> •
   <a href="#-roadmap-dos-próximos-passos"><b>[ 🚀 Machine Learning ]</b></a>
 </div>
@@ -26,9 +26,9 @@ Para navegar pelos entregáveis e visualizar o portfólio completo de projetos d
 | :--- | :--- | :--- |
 | **🌐 Portfólio Completo de Projetos** | Hub central com todos os cases de dados e soluções | [Acessar Portfólio do Fausto](https://canva.link/uyu0ddzivyfea8i) |
 | **📓 Notebook 01 — EDA & Data Quality** | Análise exploratória, higienização de dados e diagnóstico | [Abrir Notebook 01](./Tratamento%20e%20analise%20de%20dados%20-%20Transportadora.ipynb) |
-| **🤖 Notebook 02 — Machine Learning** | Modelagem preditiva e engenharia de *features* *(Em Breve)* | `notebooks/02_machine_learning.ipynb` |
-| **📊 Dashboard em Excel** | Relatório de tabelas dinâmicas e indicadores visuais | `docs/dashboard_excel.xlsx` |
-| **🖥️ Apresentação Executiva (Deck)** | Lâminas executivas em *Dark Mode* para a diretoria | [Link da Apresentação executiva](#) *(URL em breve)* |
+| **🤖 Notebook 02 — Machine Learning** | Modelagem preditiva e engenharia de *features* | *(Em Breve)* |
+| **📊 Dashboard** | Relatório de tabelas dinâmicas e indicadores visuais | *(Em Breve)* |
+| **🖥️ Apresentação Executiva (Deck)** | Lâminas executivas em *Dark Mode* para a diretoria | *(Em Breve)* |
 
 ---
 
@@ -44,11 +44,25 @@ Neste projeto de ponta a ponta, assumimos o papel de **Analistas de Dados Especi
 
 ---
 
+<a id="-sumário-do-projeto"></a>
+## 📚 Sumário do Projeto
+
+Clique em qualquer etapa abaixo para ir direto ao capítulo correspondente do projeto:
+
+1. [🛠️ Parte 1: Ambiente, Instalação e Justificativa de Bibliotecas](#1-ambiente-e-bibliotecas)
+2. [📚 Parte 2: Dicionário de Dados e Metadados de Negócio](#2-metadados-e-dicionário)
+3. [🔍 Parte 3: Data Quality, Anomalias de Cadastro e Sanitização](#3-data-quality)
+4. [📊 Parte 4: Análise Exploratória (EDA) e Padrões Ocultos de Logística](#4-eda)
+5. [🏛️ Parte 5: Síntese Executiva de Negócio (Pirâmide de Minto) & Plano de Ação](#5-sintese-executiva)
+6. [🚀 Parte 6: Roadmap para Machine Learning & Calculadora de ROI](#6-roadmap-ml)
+
+---
+
 <a id="-arquitetura-do-repositório"></a>
 ## 📁 Arquitetura do Repositório
 
 ```text
-├── README.md                                   <- Documentação principal do repositório (esta página)
+├── README.md                                   <- Documentação principal do repositório
 ├── Tratamento e analise de dados - Transportadora.ipynb <- Notebook 01: Análise Exploratória & Data Quality
 ├── .gitignore                                  <- Filtro de arquivos temporários e checkpoints do Git
 ├── data/
@@ -56,7 +70,7 @@ Neste projeto de ponta a ponta, assumimos o papel de **Analistas de Dados Especi
 │   └── processed/                              <- Dados sanitizados (logistica_df_clean.csv)
 ├── notebooks/
 │   ├── 01_eda_e_tratamento.ipynb              <- Cópia padronizada da EDA
-│   └── 02_machine_learning.ipynb              <- Notebook 02: Modelagem Preditiva & ROI
+│   └── 02_machine_learning.ipynb              <- Notebook 02: Modelagem Preditiva & ROI (Em breve)
 └── docs/
-    ├── dashboard_excel.xlsx                    <- Planilha interativa com relatórios visuais
-    └── apresentacao_executiva.pptx             <- Deck de slides executivos (Pirâmide de Minto)
+    ├── dashboard.xlsx                          <- Planilha interativa com relatórios visuais (Em breve)
+    └── apresentacao_executiva.pptx             <- Deck de slides executivos (Em breve)
