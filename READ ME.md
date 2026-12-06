@@ -28,7 +28,7 @@ Para navegar pelos entregáveis e visualizar o portfólio completo de projetos d
 | **📓 Notebook 01 — EDA & Data Quality** | Análise exploratória, higienização de dados e diagnóstico | [Abrir Notebook 01](./Tratamento%20e%20analise%20de%20dados%20-%20Transportadora.ipynb) |
 | **🤖 Notebook 02 — Machine Learning** | Modelagem preditiva e engenharia de *features* | *(Em Breve)* |
 | **📊 Dashboard** | Relatório de tabelas dinâmicas e indicadores visuais | *(Em Breve)* |
-| **🖥️ Apresentação Executiva (Deck)** | Lâminas executivas em *Dark Mode* para a diretoria | *(Em Breve)* |
+| **🖥️ Apresentação Executiva (Deck)** | Lâminas executivas em formato PDF/HTML para a diretoria | [Visualizar Apresentação](./docs/apresentacao_executiva_supply_chain.pdf) |
 
 ---
 
@@ -47,14 +47,16 @@ Neste projeto de ponta a ponta, assumimos o papel de **Analistas de Dados Especi
 <a id="-sumário-do-projeto"></a>
 ## 📚 Sumário do Projeto
 
-Clique em qualquer etapa abaixo para ir direto ao capítulo correspondente do projeto:
+Clique em qualquer etapa abaixo para navegar diretamente até a seção correspondente:
 
-1. [🛠️ Parte 1: Ambiente, Instalação e Justificativa de Bibliotecas](#1-ambiente-e-bibliotecas)
-2. [📚 Parte 2: Dicionário de Dados e Metadados de Negócio](#2-metadados-e-dicionário)
-3. [🔍 Parte 3: Data Quality, Anomalias de Cadastro e Sanitização](#3-data-quality)
-4. [📊 Parte 4: Análise Exploratória (EDA) e Padrões Ocultos de Logística](#4-eda)
-5. [🏛️ Parte 5: Síntese Executiva de Negócio (Pirâmide de Minto) & Plano de Ação](#5-sintese-executiva)
-6. [🚀 Parte 6: Roadmap para Machine Learning & Calculadora de ROI](#6-roadmap-ml)
+| Item | Seção do Projeto | Descrição da Etapa | Link de Acesso |
+| :---: | :--- | :--- | :---: |
+| **01** | **🛠️ Parte 1: Ambiente & Bibliotecas** | Configuração do ecossistema Python e justificativa técnica das ferramentas. | [Acessar](#1-ambiente-e-bibliotecas) |
+| **02** | **📚 Parte 2: Metadados & Dicionário** | Mapeamento de governança dos 42 atributos da base e tipos de variáveis. | [Acessar](#2-metadados-e-dicionário) |
+| **03** | **🔍 Parte 3: Data Quality & Sanitização** | Auditoria de anomalias temporais no ERP, ordens retidas e higienização. | [Acessar](#3-data-quality) |
+| **04** | **📊 Parte 4: Análise Exploratória (EDA)** | Diagnóstico univariado e bivariado, taxas de atraso e gargalos de frete. | [Acessar](#4-eda) |
+| **05** | **🏛️ Parte 5: Síntese Executiva (Minto)** | Conclusão estratégica, impacto em margem e matriz de ação 5W2H. | [Acessar](#5-sintese-executiva) |
+| **06** | **🚀 Parte 6: Roadmap Machine Learning** | Planejamento preditivo, engenharia de features e simulador de ROI. | [Acessar](#6-roadmap-ml) |
 
 ---
 
