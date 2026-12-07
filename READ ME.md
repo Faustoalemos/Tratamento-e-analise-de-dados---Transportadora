@@ -25,10 +25,10 @@ Para navegar pelos entregáveis e visualizar o portfólio completo de projetos d
 | Artefato / Canal | Descrição | Link de Acesso |
 | :--- | :--- | :--- |
 | **🌐 Portfólio Completo de Projetos** | Hub central com todos os cases de dados e soluções | [Acessar Portfólio do Fausto](https://canva.link/uyu0ddzivyfea8i) |
+| **🖥️ Apresentação Executiva (Deck PDF)** | Deck executivo em formato PDF estruturado via Pirâmide de Minto | [Visualizar Apresentação PDF](https://github.com/Faustoalemos/Tratamento-e-analise-de-dados---Transportadora/blob/main/Apresenta%C3%A7%C3%A3o_Executiva_Supply_Chain_Analytics.pdf) |
 | **📓 Notebook 01 — EDA & Data Quality** | Análise exploratória, higienização de dados e diagnóstico | [Abrir Notebook 01](./Tratamento%20e%20analise%20de%20dados%20-%20Transportadora.ipynb) |
 | **🤖 Notebook 02 — Machine Learning** | Modelagem preditiva e engenharia de *features* | *(Em Breve)* |
 | **📊 Dashboard** | Relatório de tabelas dinâmicas e indicadores visuais | *(Em Breve)* |
-| **🖥️ Apresentação Executiva (Deck)** | Lâminas executivas em formato PDF/HTML para a diretoria | [Visualizar Apresentação](./docs/apresentacao_executiva_supply_chain.pdf) |
 
 ---
 
@@ -64,15 +64,15 @@ Clique em qualquer etapa abaixo para navegar diretamente até a seção correspo
 ## 📁 Arquitetura do Repositório
 
 ```text
-├── README.md                                   <- Documentação principal do repositório
+├── README.md                                           <- Documentação principal do repositório
+├── Apresentação_Executiva_Supply_Chain_Analytics.pdf   <- Deck executivo em formato PDF
 ├── Tratamento e analise de dados - Transportadora.ipynb <- Notebook 01: Análise Exploratória & Data Quality
-├── .gitignore                                  <- Filtro de arquivos temporários e checkpoints do Git
+├── .gitignore                                          <- Filtro de arquivos temporários e checkpoints do Git
 ├── data/
-│   ├── raw/                                    <- Dados brutos (logistica.xlsx)
-│   └── processed/                              <- Dados sanitizados (logistica_df_clean.csv)
+│   ├── raw/                                            <- Dados brutos (logistica.xlsx)
+│   └── processed/                                      <- Dados sanitizados (logistica_df_clean.csv)
 ├── notebooks/
-│   ├── 01_eda_e_tratamento.ipynb              <- Cópia padronizada da EDA
-│   └── 02_machine_learning.ipynb              <- Notebook 02: Modelagem Preditiva & ROI (Em breve)
+│   ├── 01_eda_e_tratamento.ipynb                      <- Cópia padronizada da EDA
+│   └── 02_machine_learning.ipynb                      <- Notebook 02: Modelagem Preditiva & ROI (Em breve)
 └── docs/
-    ├── dashboard.xlsx                          <- Planilha interativa com relatórios visuais (Em breve)
-    └── apresentacao_executiva.pptx             <- Deck de slides executivos (Em breve)
+    └── dashboard.xlsx                                  <- Planilha interativa com relatórios visuais (Em breve)
